@@ -47,9 +47,24 @@ void reverse_digits() {
     (void)reversed;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int placid_thicket();
-extern "C" void swift_hollow();
-extern "C" void vivid_bridge();
+extern "C" void noble_spruce();
+extern "C" void prime_signal();
+extern "C" void subtle_spruce();
 
 int main() {
     shift_right();
@@ -58,7 +73,10 @@ int main() {
     alternate_sum();
     is_even();
     reverse_digits();
-    swift_hollow();
-    vivid_bridge();
+    collect_triples();
+    square_value();
+    noble_spruce();
+    prime_signal();
+    subtle_spruce();
     return placid_thicket();
 }
