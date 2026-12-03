@@ -31,20 +31,34 @@ void alternate_sum() {
     (void)acc;
 }
 
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int placid_thicket();
-extern void ivory_meadow();
-extern void hidden_boulder();
-extern void brisk_spruce();
-extern void brisk_maple();
+extern "C" void swift_hollow();
+extern "C" void vivid_bridge();
 
 int main() {
     shift_right();
     count_multiples();
     pick_max();
     alternate_sum();
-    ivory_meadow();
-    hidden_boulder();
-    brisk_spruce();
-    brisk_maple();
+    is_even();
+    reverse_digits();
+    swift_hollow();
+    vivid_bridge();
     return placid_thicket();
 }
