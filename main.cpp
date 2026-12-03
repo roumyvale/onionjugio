@@ -7,14 +7,6 @@ void shift_right() {
     (void)shifted;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
@@ -62,21 +54,22 @@ void square_value() {
 }
 
 extern "C" int placid_thicket();
-extern "C" void noble_spruce();
-extern "C" void prime_signal();
-extern "C" void subtle_spruce();
+extern "C" void hidden_vale();
+extern "C" void hidden_cove();
+extern "C" void calm_maple();
+extern "C" void serene_haven();
 
 int main() {
     shift_right();
-    count_multiples();
     pick_max();
     alternate_sum();
     is_even();
     reverse_digits();
     collect_triples();
     square_value();
-    noble_spruce();
-    prime_signal();
-    subtle_spruce();
+    hidden_vale();
+    hidden_cove();
+    calm_maple();
+    serene_haven();
     return placid_thicket();
 }
