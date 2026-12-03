@@ -53,11 +53,26 @@ void square_value() {
     (void)square;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
 extern "C" int placid_thicket();
-extern "C" void hidden_vale();
-extern "C" void hidden_cove();
-extern "C" void calm_maple();
-extern "C" void serene_haven();
+extern "C" void sable_fjord();
+extern "C" void sable_meadow();
+extern "C" void sable_grove();
 
 int main() {
     shift_right();
@@ -67,9 +82,10 @@ int main() {
     reverse_digits();
     collect_triples();
     square_value();
-    hidden_vale();
-    hidden_cove();
-    calm_maple();
-    serene_haven();
+    count_multiples();
+    sum_odds();
+    sable_fjord();
+    sable_meadow();
+    sable_grove();
     return placid_thicket();
 }
